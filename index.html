@@ -899,8 +899,9 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
     <article class="work">
       <span class="ann ann-b" data-pt="formação de pessoas" data-en="developing people">developing people</span>
       <div class="work-n" data-pt="Diversifica Dev: do primeiro print à arquitetura" data-en="Diversifica Dev: from first print to architecture">Diversifica Dev: from first print to architecture</div>
-      <p class="work-p" data-pt="Um curso gratuito em inglês e português para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. Em produção, com 1.246 aulas mapeadas." data-en="A free course in English and Portuguese for people who have never programmed, from the first print to defending an enterprise architecture. In production, with 1,246 lessons mapped.">A free course in English and Portuguese for people who have never programmed, from the first print to defending an enterprise architecture. In production, with 1,246 lessons mapped.</p>
-      <a class="work-a" href="https://github.com/sophie-pyxis/diversifica-dev-arquitetura" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+      <p class="work-p" data-pt="Um curso gratuito em inglês e português para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.246 aulas em 19 níveis." data-en="A free course in English and Portuguese for people who have never programmed, from the first print to defending an enterprise architecture. 1,246 lessons in 19 levels.">A free course in English and Portuguese for people who have never programmed, from the first print to defending an enterprise architecture. 1,246 lessons in 19 levels.</p>
+      <a class="work-a" href="https://sophie-pyxis.github.io/diversifica-dev-arquitetura/" data-href-en="https://sophie-pyxis.github.io/diversifica-dev-arquitetura/" data-href-pt="https://sophie-pyxis.github.io/diversifica-dev-arquitetura/pt/" target="_blank" rel="noopener" data-pt="Abrir o curso →" data-en="Open the course →">Open the course →</a>
+      <a class="work-a" style="font-size:.6rem;display:block;margin-top:.6rem" href="https://github.com/sophie-pyxis/diversifica-dev-arquitetura" target="_blank" rel="noopener" data-pt="Ver o código" data-en="View the code">View the code</a>
     </article>
 
     <article class="work">
@@ -947,6 +948,7 @@ function setLang(l){
   document.title = l==='pt' ? 'Sophie Pyxis de Paula — Liderança sênior em Dados & IA' : 'Sophie Pyxis de Paula — Senior Data & AI Leadership';
   document.querySelectorAll('[data-pt]').forEach(function(el){
     var v = l==='pt' ? el.dataset.pt : el.dataset.en;
+    if(el.dataset.hrefPt) el.href = l==='pt' ? el.dataset.hrefPt : el.dataset.hrefEn;
     if(v !== undefined) el.innerHTML = v;
   });
 }
