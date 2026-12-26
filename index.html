@@ -307,8 +307,8 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
 .tool:hover{border-color:var(--brass-dim);color:var(--bone)}
 
 /* ── repositórios ──────────────────────────────────────────── */
-.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.work{background:var(--ink);padding:1.55rem 1.4rem;display:flex;flex-direction:column;opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease,background var(--ease)}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:1px;padding:1px}
+.work{background:var(--ink);box-shadow:0 0 0 1px var(--rule);padding:1.55rem 1.4rem;display:flex;flex-direction:column;opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease,background var(--ease)}
 .work.seen{opacity:1;transform:none}
 .work:hover{background:var(--ink-2)}
 .work-n{font-family:var(--struct);font-weight:400;font-size:.96rem;letter-spacing:.06em;color:var(--bone);margin:.8rem 0 .6rem;word-break:break-word}
@@ -443,6 +443,8 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
       <a class="btn btn-fill" href="#mandate" data-pt="Ver o escopo" data-en="See the scope">See the scope</a>
       <a href="https://www.linkedin.com/in/sophie-pyxis/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
       <a class="btn" href="mailto:de.paula.geoservices@gmail.com" data-pt="Escrever" data-en="Write">Write</a>
+      <a class="btn" href="cv/sophie-pyxis-cv-en-uk.pdf" download data-en="CV in English" data-pt="CV em inglês">CV in English</a>
+      <a class="btn" href="cv/sophie-pyxis-cv-pt-br.pdf" download data-en="CV in Portuguese" data-pt="CV em português">CV in Portuguese</a>
     </div>
   </div>
 
@@ -473,11 +475,11 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
     </div>
     <div class="fig">
       <div class="fig-n">~30</div>
-      <div class="fig-l" data-pt="pessoas lideradas em <b>cinco times</b>, com ~US$ 1,8 mi de orçamento anual — Grupo Fleury" data-en="people led in <b>five teams</b>, with a ~US$1.8m annual budget — Grupo Fleury">people led in <b>five teams</b>, with a ~US$1.8m annual budget — Grupo Fleury</div>
+      <div class="fig-l" data-pt="pessoas lideradas em <b>cinco times</b>, com ~US$ 5,1 mi de orçamento anual — Grupo Fleury" data-en="people led in <b>five teams</b>, with a ~US$5.1m annual budget — Grupo Fleury">people led in <b>five teams</b>, with a ~US$5.1m annual budget — Grupo Fleury</div>
     </div>
     <div class="fig">
       <div class="fig-n">45<sup>%</sup></div>
-      <div class="fig-l" data-pt="de <b>redução no custo global de infraestrutura</b> em um ano, com nova plataforma e FinOps — AB InBev" data-en="<b>lower global infrastructure cost</b> in one year, with a new platform and FinOps — AB InBev"><b>lower global infrastructure cost</b> in one year, with a new platform and FinOps — AB InBev</div>
+      <div class="fig-l" data-pt="de <b>redução no custo da plataforma de dados</b> em um ano, de ~US$ 4,0 mi para ~US$ 2,2 mi — AB InBev" data-en="<b>lower data platform cost</b> in one year, from ~US$4.0m to ~US$2.2m — AB InBev"><b>lower data platform cost</b> in one year, from ~US$4.0m to ~US$2.2m — AB InBev</div>
     </div>
     <div class="fig">
       <div class="fig-n">45 → 8<sup>min</sup></div>
@@ -617,7 +619,7 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
     <div class="tenet">
       <span class="ann ann-b" data-pt="custo" data-en="cost">cost</span>
       <h3 data-pt="Todo desenho tem uma fatura" data-en="Every design has an invoice">Every design has an invoice</h3>
-      <p data-pt="Arquitetura sem racional de custo é opinião. Na AB InBev, FinOps, unit economics e negociação com fornecedores cortaram 45% do custo global de infraestrutura." data-en="Architecture without a cost rationale is opinion. At AB InBev, FinOps, unit economics and vendor negotiation cut global infrastructure cost by 45%.">Architecture without a cost rationale is opinion. At AB InBev, FinOps, unit economics and vendor negotiation cut global infrastructure cost by 45%.</p>
+      <p data-pt="Arquitetura sem racional de custo é opinião. Na AB InBev, FinOps, unit economics e negociação com fornecedores cortaram 45% do custo da plataforma global de dados." data-en="Architecture without a cost rationale is opinion. At AB InBev, FinOps, unit economics and vendor negotiation cut the cost of the global data platform by 45%.">Architecture without a cost rationale is opinion. At AB InBev, FinOps, unit economics and vendor negotiation cut the cost of the global data platform by 45%.</p>
     </div>
   </div>
 </section>
@@ -658,12 +660,12 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
       <div>
         <h3 class="entry-org">Grupo Fleury</h3>
         <div class="entry-role">Principal Enterprise Architect — IT, Digital &amp; Innovation (B2B &amp; B2C)</div>
-        <p class="entry-body" data-pt="Primeira Enterprise Architect da área de IT, Digital e Inovação de um dos maiores grupos de medicina diagnóstica do Brasil. Liderei cerca de 30 arquitetos, engenheiros sênior e líderes em cinco times, em B2B, B2C e Operações: contratação, 1:1, avaliação de desempenho, promoções e um orçamento anual de ~US$ 1,8 milhão para pessoas e plataformas. Negociei um contrato de consultoria de US$ 1,5 milhão e atingi 120% de uma meta de receita de US$ 1 milhão." data-en="First Enterprise Architect in IT, Digital and Innovation at one of Brazil’s largest healthcare diagnostics groups. I led about 30 architects, senior engineers and leads in five teams across B2B, B2C and Operations: hiring, 1:1s, performance reviews, promotions and a ~US$1.8 million annual budget for people and platforms. I negotiated a US$1.5 million consulting contract and reached 120% of a US$1 million revenue target.">First Enterprise Architect in IT, Digital and Innovation at one of Brazil’s largest healthcare diagnostics groups. I led about 30 architects, senior engineers and leads in five teams across B2B, B2C and Operations: hiring, 1:1s, performance reviews, promotions and a ~US$1.8 million annual budget for people and platforms. I negotiated a US$1.5 million consulting contract and reached 120% of a US$1 million revenue target.</p>
+        <p class="entry-body" data-pt="Primeira Enterprise Architect da área de IT, Digital e Inovação de um dos maiores grupos de medicina diagnóstica do Brasil. Liderei cerca de 30 arquitetos, engenheiros sênior e líderes em cinco times, em B2B, B2C e Operações: contratação, 1:1, avaliação de desempenho, promoções e um orçamento anual de ~US$ 5,1 milhões para pessoas, plataforma e consultoria, que geri e aprovei. Negociei o contrato de consultoria de ~US$ 1,5 milhão, e a área atingiu 120% da meta de receita de US$ 1 milhão." data-en="First Enterprise Architect in IT, Digital and Innovation at one of Brazil’s largest healthcare diagnostics groups. I led about 30 architects, senior engineers and leads in five teams across B2B, B2C and Operations: hiring, 1:1s, performance reviews, promotions and a ~US$5.1 million annual budget for people, platform and consulting, which I managed and approved. I negotiated the ~US$1.5 million consulting contract, and the area reached 120% of its US$1 million revenue target.">First Enterprise Architect in IT, Digital and Innovation at one of Brazil’s largest healthcare diagnostics groups. I led about 30 architects, senior engineers and leads in five teams across B2B, B2C and Operations: hiring, 1:1s, performance reviews, promotions and a ~US$5.1 million annual budget for people, platform and consulting, which I managed and approved. I negotiated the ~US$1.5 million consulting contract, and the area reached 120% of its US$1 million revenue target.</p>
         <p class="entry-body" data-pt="Construí o Architecture Review Board e a governança de ADRs do zero. Orientei o VP Digital e o C-suite, traduzindo dívida técnica em decisões de CapEx e OpEx, e conduzi avaliações de build versus buy, desenho de modelo operacional e priorização de portfólio. Defini padrões de pipelines de dados, streaming de eventos, APIs, CI/CD, observabilidade e interoperabilidade em saúde (HL7/FHIR)." data-en="I built the Architecture Review Board and ADR governance from zero. I advised the Digital VP and the C-suite, translating technical debt into CapEx and OpEx decisions, and led build-versus-buy evaluations, operating model design and portfolio prioritisation. I set standards for data pipelines, event streaming, APIs, CI/CD, observability and healthcare interoperability (HL7/FHIR).">I built the Architecture Review Board and ADR governance from zero. I advised the Digital VP and the C-suite, translating technical debt into CapEx and OpEx decisions, and led build-versus-buy evaluations, operating model design and portfolio prioritisation. I set standards for data pipelines, event streaming, APIs, CI/CD, observability and healthcare interoperability (HL7/FHIR).</p>
         <dl class="kpis">
           <div><dt data-pt="Time" data-en="Team">Team</dt><dd data-pt="~30 pessoas · 5 times" data-en="~30 people · 5 teams">~30 people · 5 teams</dd></div>
           <div><dt data-pt="Portfólio" data-en="Portfolio">Portfolio</dt><dd data-pt="419+ sistemas" data-en="419+ systems">419+ systems</dd></div>
-          <div><dt data-pt="Orçamento gerido" data-en="Budget managed">Budget managed</dt><dd data-pt="~US$ 1,8 mi por ano" data-en="~US$1.8m a year">~US$1.8m a year</dd></div>
+          <div><dt data-pt="Orçamento gerido" data-en="Budget managed">Budget managed</dt><dd data-pt="~US$ 5,1 mi por ano" data-en="~US$5.1m a year">~US$5.1m a year</dd></div>
           <div><dt data-pt="Alcance dos padrões" data-en="Reach of standards">Reach of standards</dt><dd data-pt="~630 engenheiros" data-en="~630 engineers">~630 engineers</dd></div>
         </dl>
         <div class="tags"><span class="tag">TOGAF</span><span class="tag">ArchiMate</span><span class="tag">C4 Model</span><span class="tag">Responsible AI</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">GCP</span><span class="tag">Oracle</span><span class="tag">Databricks</span><span class="tag">ANVISA</span><span class="tag">LGPD</span></div>
@@ -677,12 +679,12 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
       <div>
         <h3 class="entry-org">AB InBev — Global Martech</h3>
         <div class="entry-role">Senior Solutions Architect — AI/ML &amp; Data Platform</div>
-        <p class="entry-body" data-pt="Conduzi a prática global de dados da Martech, à frente de 12 pessoas em dois times que redesenhei, com responsabilidade técnica pelos dados de 23 mercados e US$ 7,2 bilhões de investimento anual em marketing e vendas. Defini estratégia e roadmap com VPs globais e atingi uma meta de receita de US$ 1,2 milhão." data-en="I ran the global data practice for Martech, leading 12 people in two teams that I redesigned, with technical ownership of data across 23 markets and US$7.2 billion of annual marketing and sales investment. I set strategy and roadmap with global VPs and met a US$1.2 million revenue target.">I ran the global data practice for Martech, leading 12 people in two teams that I redesigned, with technical ownership of data across 23 markets and US$7.2 billion of annual marketing and sales investment. I set strategy and roadmap with global VPs and met a US$1.2 million revenue target.</p>
-        <p class="entry-body" data-pt="Reduzi em 45% o custo global de infraestrutura com FinOps, unit economics e negociação com fornecedores. Entregamos o lakehouse global, com 1.000+ fontes e 40% menos tempo de processamento, e a plataforma de MLOps que leva modelos estatísticos confiáveis de Marketing Mix à produção, em escala de 1,2 PB, com migração de legados, streaming em tempo real, CI/CD e compliance com LGPD e GDPR." data-en="I cut global infrastructure cost by 45% through FinOps, unit economics and vendor negotiation. We delivered the global lakehouse, with 1,000+ sources and 40% less processing time, and the MLOps platform that takes reliable statistical Marketing Mix models to production at 1.2 PB scale, with legacy migration, real-time streaming, CI/CD and LGPD and GDPR compliance.">I cut global infrastructure cost by 45% through FinOps, unit economics and vendor negotiation. We delivered the global lakehouse, with 1,000+ sources and 40% less processing time, and the MLOps platform that takes reliable statistical Marketing Mix models to production at 1.2 PB scale, with legacy migration, real-time streaming, CI/CD and LGPD and GDPR compliance.</p>
+        <p class="entry-body" data-pt="Conduzi a prática global de dados da Martech, à frente de 12 pessoas em dois times que redesenhei, com ~US$ 4,2 milhões de custos anuais, responsabilidade técnica pelos dados de 23 mercados e US$ 7,2 bilhões de investimento anual em marketing e vendas. Defini estratégia e roadmap com VPs globais e atingi uma meta de receita de US$ 1,2 milhão." data-en="I ran the global data practice for Martech, leading 12 people in two teams that I redesigned, with ~US$4.2 million in annual costs, technical ownership of data across 23 markets and US$7.2 billion of annual marketing and sales investment. I set strategy and roadmap with global VPs and met a US$1.2 million revenue target.">I ran the global data practice for Martech, leading 12 people in two teams that I redesigned, with ~US$4.2 million in annual costs, technical ownership of data across 23 markets and US$7.2 billion of annual marketing and sales investment. I set strategy and roadmap with global VPs and met a US$1.2 million revenue target.</p>
+        <p class="entry-body" data-pt="Reduzi em 45% o custo da plataforma global de dados em um ano, de ~US$ 4,0 milhões para ~US$ 2,2 milhões, com FinOps, unit economics e negociação com fornecedores. Entregamos o lakehouse global, com 1.000+ fontes e 40% menos tempo de processamento, e a plataforma de MLOps que leva modelos estatísticos confiáveis de Marketing Mix à produção, em escala de 1,2 PB, com migração de legados, streaming em tempo real, CI/CD e compliance com LGPD e GDPR." data-en="I cut the cost of the global data platform by 45% in one year, from ~US$4.0 million to ~US$2.2 million, through FinOps, unit economics and vendor negotiation. We delivered the global lakehouse, with 1,000+ sources and 40% less processing time, and the MLOps platform that takes reliable statistical Marketing Mix models to production at 1.2 PB scale, with legacy migration, real-time streaming, CI/CD and LGPD and GDPR compliance.">I cut the cost of the global data platform by 45% in one year, from ~US$4.0 million to ~US$2.2 million, through FinOps, unit economics and vendor negotiation. We delivered the global lakehouse, with 1,000+ sources and 40% less processing time, and the MLOps platform that takes reliable statistical Marketing Mix models to production at 1.2 PB scale, with legacy migration, real-time streaming, CI/CD and LGPD and GDPR compliance.</p>
         <dl class="kpis">
           <div><dt data-pt="Time" data-en="Team">Team</dt><dd data-pt="12 pessoas · 2 times" data-en="12 people · 2 teams">12 people · 2 teams</dd></div>
           <div><dt data-pt="Escopo" data-en="Scope">Scope</dt><dd data-pt="23 mercados" data-en="23 markets">23 markets</dd></div>
-          <div><dt data-pt="Resultado" data-en="Outcome">Outcome</dt><dd data-pt="−45% de custo global de infraestrutura" data-en="−45% global infrastructure cost">−45% global infrastructure cost</dd></div>
+          <div><dt data-pt="Resultado" data-en="Outcome">Outcome</dt><dd data-pt="−45% no custo da plataforma de dados" data-en="−45% data platform cost">−45% data platform cost</dd></div>
         </dl>
         <div class="tags"><span class="tag">FinOps</span><span class="tag">Azure</span><span class="tag">Microsoft Fabric</span><span class="tag">Databricks</span><span class="tag">Snowflake</span><span class="tag">Unity Catalog</span><span class="tag">MLflow</span><span class="tag">Power BI</span></div>
       </div>
@@ -695,8 +697,8 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
       <div>
         <h3 class="entry-org">Pie</h3>
         <div class="entry-role">Pre-sales Solutions Architect — AI/ML &amp; Data Platform</div>
-        <p class="entry-body" data-pt="Liderei a pré-venda técnica em todo o ciclo de vendas para grandes clientes B2B do Reino Unido, com mais de 30 propostas e mais de 10 contratos fechados: discovery, workshops, demos, provas de conceito, RFPs, preço, ROI e negociação, até a adoção e a renovação. Escrevi business cases para o board e conduzi a plataforma de Making Tax Digital até o reconhecimento formal do HMRC e a entrega do SA100 em produção, dentro do prazo legal." data-en="I led technical pre-sales across the full sales cycle for large UK B2B customers, with 30+ proposals and 10+ contracts won: discovery, workshops, demos, proofs of concept, RFPs, pricing, ROI and negotiation, through to adoption and renewal. I wrote business cases for the board and led the Making Tax Digital platform to formal HMRC recognition and production SA100 delivery, within statutory deadlines.">I led technical pre-sales across the full sales cycle for large UK B2B customers, with 30+ proposals and 10+ contracts won: discovery, workshops, demos, proofs of concept, RFPs, pricing, ROI and negotiation, through to adoption and renewal. I wrote business cases for the board and led the Making Tax Digital platform to formal HMRC recognition and production SA100 delivery, within statutory deadlines.</p>
-        <p class="entry-body" data-pt="Dirigi times multifuncionais e negociações com fornecedores. Colocamos IA em produção com 99,7% de acurácia em 250 mil documentos fiscais e automatizamos 95% do onboarding de clientes, com 45% menos overhead operacional." data-en="I directed cross-functional teams and vendor negotiations. We put AI into production with 99.7% accuracy on 250,000 tax documents and automated 95% of client onboarding, with 45% less operational overhead.">I directed cross-functional teams and vendor negotiations. We put AI into production with 99.7% accuracy on 250,000 tax documents and automated 95% of client onboarding, with 45% less operational overhead.</p>
+        <p class="entry-body" data-pt="Liderei a pré-venda técnica em todo o ciclo de vendas para grandes clientes B2B do Reino Unido, com mais de 30 propostas, mais de 10 contratos fechados e a meta anual de receita de £500 mil atingida: discovery, workshops, demos, provas de conceito, RFPs, preço, ROI e negociação, até a adoção e a renovação. Escrevi business cases para o board e conduzi a plataforma de Making Tax Digital até o reconhecimento formal do HMRC e a entrega do SA100 em produção, dentro do prazo legal." data-en="I led technical pre-sales across the full sales cycle for large UK B2B customers, with 30+ proposals, 10+ contracts won and a £500,000 annual revenue target met: discovery, workshops, demos, proofs of concept, RFPs, pricing, ROI and negotiation, through to adoption and renewal. I wrote business cases for the board and led the Making Tax Digital platform to formal HMRC recognition and production SA100 delivery, within statutory deadlines.">I led technical pre-sales across the full sales cycle for large UK B2B customers, with 30+ proposals, 10+ contracts won and a £500,000 annual revenue target met: discovery, workshops, demos, proofs of concept, RFPs, pricing, ROI and negotiation, through to adoption and renewal. I wrote business cases for the board and led the Making Tax Digital platform to formal HMRC recognition and production SA100 delivery, within statutory deadlines.</p>
+        <p class="entry-body" data-pt="Gerenciei quatro engenheiros sênior, com custos totais de ~£840 mil por ano, e dirigi times multifuncionais e negociações com fornecedores. Colocamos IA em produção com 99,7% de acurácia em 250 mil documentos fiscais e automatizamos 95% do onboarding de clientes, com 45% menos overhead operacional." data-en="I managed four senior engineers, with total costs of ~£840,000 a year, and directed cross-functional teams and vendor negotiations. We put AI into production with 99.7% accuracy on 250,000 tax documents and automated 95% of client onboarding, with 45% less operational overhead.">I managed four senior engineers, with total costs of ~£840,000 a year, and directed cross-functional teams and vendor negotiations. We put AI into production with 99.7% accuracy on 250,000 tax documents and automated 95% of client onboarding, with 45% less operational overhead.</p>
         <dl class="kpis">
           <div><dt data-pt="Clientes" data-en="Customers">Customers</dt><dd data-pt="Grandes empresas B2B do Reino Unido · 30+ propostas · 10+ contratos" data-en="Large UK B2B companies · 30+ proposals · 10+ contracts">Large UK B2B companies · 30+ proposals · 10+ contracts</dd></div>
           <div><dt data-pt="Resultado" data-en="Outcome">Outcome</dt><dd data-pt="Onboarding de 45 para 8 minutos" data-en="Onboarding from 45 to 8 minutes">Onboarding from 45 to 8 minutes</dd></div>
@@ -841,15 +843,64 @@ section[id]{scroll-margin-top:calc(var(--bar) + 1rem)}
     <article class="work">
       <span class="ann ann-b" data-pt="governança de decisões" data-en="decision governance">decision governance</span>
       <div class="work-n">ADR Hub</div>
-      <p class="work-p" data-pt="API open source para gerir Architecture Decision Records com trilha de auditoria, regras de compliance e custo. Dá a um time o histórico de por que cada decisão foi tomada." data-en="Open-source API for managing Architecture Decision Records with an audit trail, compliance rules and cost fields. It gives a team the history of why each decision was made.">Open-source API for managing Architecture Decision Records with an audit trail, compliance rules and cost fields. It gives a team the history of why each decision was made.</p>
+      <p class="work-p" data-pt="API open source para decisões de arquitetura: decisões importantes pedem mais seções, evidência e uma segunda pessoa, e toda mudança fica no histórico." data-en="Open-source API for architecture decisions: important ones need more sections, evidence and a second person, and every change stays in the history.">Open-source API for architecture decisions: important ones need more sections, evidence and a second person, and every change stays in the history.</p>
       <a class="work-a" href="https://github.com/sophie-pyxis/adr_hub" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
     </article>
 
     <article class="work">
+      <span class="ann ann-b" data-pt="nuvem" data-en="cloud">cloud</span>
+      <div class="work-n">Azure reference architectures</div>
+      <p class="work-p" data-pt="Quatro arquiteturas em Azure, cada uma com a decisão que importa, a opção recusada e o equivalente em AWS." data-en="Four architectures on Azure, each with the decision that matters, the option refused and the AWS equivalent.">Four architectures on Azure, each with the decision that matters, the option refused and the AWS equivalent.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/azure-architecture-reference" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
+      <span class="ann ann-b" data-pt="caso de mentoria · bebidas" data-en="mentoring case · beverages">mentoring case · beverages</span>
+      <div class="work-n">Beverage sales lakehouse</div>
+      <p class="work-p" data-pt="Um lakehouse pequeno que presta contas de cada linha: válida, em quarentena ou duplicada." data-en="A small lakehouse that accounts for every row: valid, quarantined or duplicated.">A small lakehouse that accounts for every row: valid, quarantined or duplicated.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/case-beverage-sales-lakehouse" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
+      <span class="ann ann-b" data-pt="caso de mentoria · bancos" data-en="mentoring case · banking">mentoring case · banking</span>
+      <div class="work-n">Serverless scoring API</div>
+      <p class="work-p" data-pt="Modelo de risco de crédito em AWS Lambda, sem servidor de modelo e sem pickle." data-en="A credit-risk model served from AWS Lambda, with no model server and no pickle.">A credit-risk model served from AWS Lambda, with no model server and no pickle.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/case-ml-scoring-api" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
+      <span class="ann ann-b" data-pt="caso de mentoria · marketing" data-en="mentoring case · marketing">mentoring case · marketing</span>
+      <div class="work-n">Which discount pays?</div>
+      <p class="work-p" data-pt="Escolha de um desconto a partir de um experimento aleatorizado, medida em dinheiro e não em conversão." data-en="Choosing a discount from a randomised experiment, on money and not on conversion.">Choosing a discount from a randomised experiment, on money and not on conversion.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/case-promotion-experiment" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
+      <span class="ann ann-b" data-pt="caso de mentoria · geoespacial" data-en="mentoring case · geospatial">mentoring case · geospatial</span>
+      <div class="work-n">Deforestation by municipality</div>
+      <p class="work-p" data-pt="Área desmatada por município, sem contar o mesmo hectare duas vezes." data-en="Deforested area by municipality, without counting a hectare twice.">Deforested area by municipality, without counting a hectare twice.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/case-deforestation-monitoring" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
+      <span class="ann ann-b" data-pt="caso de mentoria · legaltech" data-en="mentoring case · legaltech">mentoring case · legaltech</span>
+      <div class="work-n">Star rating from review text</div>
+      <p class="work-p" data-pt="Previsão de nota de 1 a 5 a partir de um texto em português, com um teste honesto." data-en="Predicting a 1 to 5 rating from a Portuguese review, with an honest test.">Predicting a 1 to 5 rating from a Portuguese review, with an honest test.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/case-review-rating-nlp" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
+      <span class="ann ann-b" data-pt="comunidade" data-en="community">community</span>
+      <div class="work-n">Win prediction from LoL line-ups</div>
+      <p class="work-p" data-pt="Quanto de uma partida se decide antes de começar. Com Mário Vasconcelos, para a comunidade Dados de Fato." data-en="How much of a match is decided before it starts. With Mário Vasconcelos, for the Dados de Fato community.">How much of a match is decided before it starts. With Mário Vasconcelos, for the Dados de Fato community.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/lol-win-prediction" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+    </article>
+
+    <article class="work">
       <span class="ann ann-b" data-pt="formação de pessoas" data-en="developing people">developing people</span>
-      <div class="work-n">Aulas TransDevs</div>
-      <p class="work-p" data-pt="Notebooks das aulas do programa que formou mais de 2.000 pessoas em Python, dados e IA." data-en="Lesson notebooks from the programme that trained more than 2,000 people in Python, data and AI.">Lesson notebooks from the programme that trained more than 2,000 people in Python, data and AI.</p>
-      <a class="work-a" href="https://github.com/sophie-pyxis/aulas_transdevs" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
+      <div class="work-n">Python básico</div>
+      <p class="work-p" data-pt="Quatro aulas em português para quem nunca programou, usadas no programa da DiversificaDev." data-en="Four lessons in Portuguese for people who have never programmed, used in the DiversificaDev programme.">Four lessons in Portuguese for people who have never programmed, used in the DiversificaDev programme.</p>
+      <a class="work-a" href="https://github.com/sophie-pyxis/python-basico" target="_blank" rel="noopener" data-pt="Abrir →" data-en="Open →">Open →</a>
     </article>
 
     <article class="work">

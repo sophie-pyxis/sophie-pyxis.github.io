@@ -4,6 +4,7 @@ Source of [sophie-pyxis.github.io](https://sophie-pyxis.github.io), the portfoli
 
 - **English** is the default language. Portuguese: [`?lang=pt`](https://sophie-pyxis.github.io/?lang=pt)
 - One static page (`index.html`), with no build step
+- CVs to download: [English](cv/sophie-pyxis-cv-en-uk.pdf) and [Portuguese](cv/sophie-pyxis-cv-pt-br.pdf)
 - Served by GitHub Pages from the `main` branch
 
 ## Run locally
