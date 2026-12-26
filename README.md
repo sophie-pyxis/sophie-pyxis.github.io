@@ -6,6 +6,7 @@ Source of [sophie-pyxis.github.io](https://sophie-pyxis.github.io), the portfoli
 - One static page (`index.html`), with no build step
 - CVs to download: [English](cv/sophie-pyxis-cv-en-uk.pdf) and [Portuguese](cv/sophie-pyxis-cv-pt-br.pdf)
 - Served by GitHub Pages from the `main` branch
+- `sitemap.xml` and `robots.txt` list the public pages for search engines. The `.txt` file with 32 characters is a public [IndexNow](https://www.indexnow.org/documentation) ownership code, not a secret
 
 ## Run locally
 
