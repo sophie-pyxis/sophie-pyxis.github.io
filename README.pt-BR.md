@@ -26,6 +26,13 @@ O site de uma Principal Data Architect: trajetória, resultados e onze projetos 
 | Trabalho aberto | Onze projetos, cada um com página interativa e código |
 | Contato | LinkedIn, e-mail e o CV em duas línguas |
 
+## Os projetos trabalham juntos
+
+Os cases e o ADR Hub têm um guia de mentoria que liga a mesma ideia em outros repositórios: uma repetição com um só efeito, uma decisão que foi substituída, uma dúvida que vai para uma pessoa. Dois deles ajudam em qualquer projeto seu:
+
+- O [ADR Hub](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) diz que nível uma decisão tem, quem aprova e o que escrever.
+- O [SOPA Ontology Graph](https://github.com/sophie-pyxis/sopa-ontology-graph/blob/main/docs/pt/architect-practice.md) dá ao seu assistente o mesmo jeito de trabalhar, e uma memória com fontes e datas.
+
 ## Como é feito
 
 Uma página, [`index.html`](index.html), sem framework e sem etapa de build. O GitHub Pages publica a partir do `main`.

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sophie-pyxis.github.io/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://sophie-pyxis.github.io/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/case-ml-scoring-api/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/case-ml-scoring-api/pt/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/pt/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://sophie-pyxis.github.io/adr_hub/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://sophie-pyxis.github.io/adr_hub/pt/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://sophie-pyxis.github.io/adr_hub/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://sophie-pyxis.github.io/adr_hub/pt/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/azure-architecture-reference/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/azure-architecture-reference/pt/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/case-promotion-experiment/</loc><lastmod>2026-12-26</lastmod></url>
@@ -25,6 +25,6 @@
   <url><loc>https://sophie-pyxis.github.io/sopa-architecture-formation/pt/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/sopa-architecture-formation/pt/mapa.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://sophie-pyxis.github.io/sopa-architecture-formation/pt/leituras.html</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://sophie-pyxis.github.io/sopa-ontology-graph/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://sophie-pyxis.github.io/sopa-ontology-graph/pt/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://sophie-pyxis.github.io/sopa-ontology-graph/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://sophie-pyxis.github.io/sopa-ontology-graph/pt/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
